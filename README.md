@@ -1,5 +1,7 @@
 # InboxPilot
 
+[Open the live demo](https://inboxpilot-mu.vercel.app/) · No sign-in required. Review decisions stay in your browser.
+
 A review queue for Kelvin Home Appliances. Replay a day of support mail, inspect the evidence behind each decision, and approve a draft or route the message locally. All data is fictional. The public fixture uses masked IDs and phone numbers. Tests generate dummy values to exercise redaction.
 
 ## Run
